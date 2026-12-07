@@ -18,7 +18,7 @@
     "prepare": "husky"
   },
   "devDependencies": {
-    "@commitlint/cli": "^21.2.4",
+    "@commitlint/cli": "^21.3.0",
     "@thetigeregg/commitlint-config": "^2.0.3",
     "@thetigeregg/dev-cli": "^5.1.0",
     "@thetigeregg/lint-staged-config": "^2.0.0",
